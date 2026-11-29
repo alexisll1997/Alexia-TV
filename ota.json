@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.alexia",
-  "versionCode": 43776,
-  "versionName": "4.35.3",
+  "versionCode": 43823,
+  "versionName": "4.35.40",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/alexisll1997/Alexia-TV/main/releases/43776/Alexia.TV.apk",
-  "size": 65474953,
-  "sha256": "c5de99dfaa51891eadf4dea47b70d43a305ca0a9a1e12b1252ad2a9f19fb38b7",
-  "notes": "Mejora de aspecto y cambios de soporte."
+  "url": "https://raw.githubusercontent.com/alexisll1997/Alexia-TV/main/releases/43823/Alexia.TV.apk",
+  "size": 65493707,
+  "sha256": "6ef5185da82a5b762d6254b73b2359f227bda944e4460a60e84c09a1cebdbd59",
+  "notes": "Nueva Imagen y Canales Actualiza para disfrutar"
 }
