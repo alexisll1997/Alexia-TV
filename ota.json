@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.alexia",
-  "versionCode": 43823,
-  "versionName": "4.35.40",
+  "versionCode": 43824,
+  "versionName": "4.35.41",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/alexisll1997/Alexia-TV/main/releases/43823/Alexia.TV.apk",
-  "size": 66240192,
-  "sha256": "9eb3cc63377ab3effc214b1c137306f9b9348c366fcc0d6364afe21fdff4b82a",
-  "notes": "Nueva imagen y canales"
+  "url": "https://raw.githubusercontent.com/alexisll1997/Alexia-TV/main/releases/43824/Alexia.TV.apk",
+  "size": 66240113,
+  "sha256": "08a3a6213430aa1510bbac4278711c9af6ccc236e37123efcf2fd9a63ab88db9",
+  "notes": "Corregido logo qudel menu princial"
 }
