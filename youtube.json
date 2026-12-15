@@ -1,15 +1,15 @@
 {
   "version_minima": 20303,
-  "url": "https://github.com",
+  "url": "https://github.com/alexisll1997/Alexia-TV/releases/download/youtube-v2.0.3/YouTubePlus_v2.0.3.apk",
   "sha256": "1365c130d53c6782798436fa97c59a6730d05c4982757fa181101eb8461fe297",
   "bytes": 153231811,
   "arm64-v8a": {
-    "url": "https://github.com",
+    "url": "https://github.com/alexisll1997/Alexia-TV/releases/download/youtube-v2.0.3/YouTubePlus_v2.0.3.apk",
     "sha256": "1365c130d53c6782798436fa97c59a6730d05c4982757fa181101eb8461fe297",
     "bytes": 153231811
   },
   "armeabi-v7a": {
-    "url": "https://github.com",
+    "url": "https://github.com/alexisll1997/Alexia-TV/releases/download/youtube-v2.0.3/YouTubePlus_v2.0.3.apk",
     "sha256": "1365c130d53c6782798436fa97c59a6730d05c4982757fa181101eb8461fe297",
     "bytes": 153231811
   }
