@@ -1,9 +1,11 @@
 #!/bin/bash
+set -e
 cd ~/Alexia-TV
 git pull
-read -p "Nuevo versionCode (ej. 43776): " VCODE
-read -p "Nuevo versionName (ej. 4.35.3): " VNAME
+read -p "Nuevo versionCode (ej. 43826): " VCODE
+read -p "Nuevo versionName (ej. 4.35.43): " VNAME
 read -p "Notas de la actualizacion: " NOTES
+rm -rf releases/*
 mkdir -p releases/$VCODE
 cp "/storage/emulated/0/Apktool_M/Alexia TV.apk" releases/$VCODE/Alexia.TV.apk
 SIZE=$(wc -c < releases/$VCODE/Alexia.TV.apk | tr -d " ")

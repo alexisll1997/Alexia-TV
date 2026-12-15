@@ -1,10 +1,10 @@
 {
   "packageName": "com.xuper.alexia",
-  "versionCode": 43825,
-  "versionName": "4.35.42",
+  "versionCode": 43938,
+  "versionName": "4.35.85",
   "minSdk": 22,
-  "url": "https://raw.githubusercontent.com/alexisll1997/Alexia-TV/main/releases/43825/Alexia.TV.apk",
-  "size": 66343709,
-  "sha256": "f6398defc215322a5ab49c7f3c847b4c617cf758143f452f4bfc86f6f0cf328f",
-  "notes": "corregido errores en logos"
+  "url": "https://raw.githubusercontent.com/alexisll1997/Alexia-TV/main/releases/43938/Alexia.TV.apk",
+  "size": 74358676,
+  "sha256": "b5d893df29841a507f8eeffedc675a09b945db6e0125148421fd5178b507ad80",
+  "notes": "Nuevos Canales Deportivos, Diseño HD y Youtube+ sin Anuncios By:Osuna"
 }
