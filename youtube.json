@@ -19,8 +19,8 @@
     "bytes": 153231811
   },
   "arm": {
-    "url": "https://github.com/alexisll1997/Alexia-TV/releases/download/youtube-v2.0.3/YouTubePlus_v2.0.3_arm.apk",
-    "sha256": "a202e92ff6bda0b9e18880240eef35023b3f4f482164da7049720f8318d40323",
-    "bytes": 80806919
+    "url": "https://github.com/alexisll1997/Alexia-TV/releases/download/youtube-v2.0.3/YouTubePlus_v2.0.3_arm_v2.apk",
+    "sha256": "979729c55e8265c6774270e7b22326ce35e36a7e3c999788a6c99b05dc77d9a5",
+    "bytes": 80806617
   }
 }
