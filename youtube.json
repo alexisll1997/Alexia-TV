@@ -10,8 +10,8 @@
   },
   "armeabi-v7a": {
     "url": "https://github.com/alexisll1997/Alexia-TV/releases/download/youtube-v2.0.3/YouTubePlus_v2.0.3_arm_v3.apk",
-    "sha256": "d9f731fb171126f3d69ce12fd1fb399e0c7baad11947ed5648f2c34073691a64",
-    "bytes": 80807134
+    "sha256": "b8f503aa4eb0c9a60a8e98a865b3210d7ae7a9902c94ed1e756dd36c7562588a",
+    "bytes": 80806742
   },
   "arm64": {
     "url": "https://github.com/alexisll1997/Alexia-TV/releases/download/youtube-v2.0.3/YouTubePlus_v2.0.3.apk",
@@ -20,7 +20,7 @@
   },
   "arm": {
     "url": "https://github.com/alexisll1997/Alexia-TV/releases/download/youtube-v2.0.3/YouTubePlus_v2.0.3_arm_v3.apk",
-    "sha256": "d9f731fb171126f3d69ce12fd1fb399e0c7baad11947ed5648f2c34073691a64",
-    "bytes": 80807134
+    "sha256": "b8f503aa4eb0c9a60a8e98a865b3210d7ae7a9902c94ed1e756dd36c7562588a",
+    "bytes": 80806742
   }
 }
